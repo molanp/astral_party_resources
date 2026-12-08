@@ -651,13 +651,13 @@
  },
  "70204": {
   "res": "70204",
-  "dir": "",
-  "file": ""
+  "dir": "account_avatars",
+  "file": "70204.png"
  },
  "70205": {
   "res": "70205",
-  "dir": "",
-  "file": ""
+  "dir": "account_avatars",
+  "file": "70205.png"
  },
  "70206": {
   "res": "70206",
@@ -683,6 +683,41 @@
   "res": "70210",
   "dir": "account_avatars",
   "file": "70210.png"
+ },
+ "70211": {
+  "res": "70211",
+  "dir": "account_avatars",
+  "file": "70211.png"
+ },
+ "70212": {
+  "res": "70212",
+  "dir": "account_avatars",
+  "file": "70212.png"
+ },
+ "70213": {
+  "res": "70213",
+  "dir": "account_avatars",
+  "file": "70213.png"
+ },
+ "70884": {
+  "res": "709307",
+  "dir": "account_avatars",
+  "file": "709307.png"
+ },
+ "70885": {
+  "res": "709308",
+  "dir": "account_avatars",
+  "file": "709308.png"
+ },
+ "70886": {
+  "res": "70886",
+  "dir": "account_avatars",
+  "file": "70886.png"
+ },
+ "70887": {
+  "res": "70887",
+  "dir": "account_avatars",
+  "file": "70887.png"
  },
  "70888": {
   "res": "70888",

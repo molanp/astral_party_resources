@@ -82,7 +82,11 @@
   "cardback/75080.png",
   "cardback/75081.png",
   "cardback/75082.png",
-  "cardback/75083.png"
+  "cardback/75083.png",
+  "cardback/75084.png",
+  "cardback/75085.png",
+  "cardback/75086.png",
+  "cardback/75087.png"
  ],
  "handcard": [
   "handcard/10001.png",
@@ -99,6 +103,7 @@
   "handcard/10011.png",
   "handcard/10012.png",
   "handcard/10013.png",
+  "handcard/10014.png",
   "handcard/20001.png",
   "handcard/20002.png",
   "handcard/20003.png",
@@ -162,7 +167,10 @@
   "handcard/21028.png",
   "handcard/21029.png",
   "handcard/21030.png",
-  "handcard/21031.png"
+  "handcard/21031.png",
+  "handcard/21032.png",
+  "handcard/21033.png",
+  "handcard/21034.png"
  ],
  "cardback_item": [
   "cardback_item/75001.png",
@@ -247,6 +255,10 @@
   "cardback_item/75080.png",
   "cardback_item/75081.png",
   "cardback_item/75082.png",
-  "cardback_item/75083.png"
+  "cardback_item/75083.png",
+  "cardback_item/75084.png",
+  "cardback_item/75085.png",
+  "cardback_item/75086.png",
+  "cardback_item/75087.png"
  ]
 }

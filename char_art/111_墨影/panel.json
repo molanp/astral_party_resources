@@ -16,7 +16,12 @@
    "name": "暗影融合",
    "description": "吸收所有影子，每吸收一个影子使自身攻击力+1，防御力+1，持续1回合。",
    "round": 3,
-   "parameters": [],
+   "parameters": [
+    {
+     "meaning": "技能所需召唤物 ID",
+     "value": 11111
+    }
+   ],
    "buffs": [
     {
      "id": 1110101,
@@ -53,7 +58,12 @@
    "name": "暗影融合",
    "description": "选择一个影子进行传送，随后吸收所有影子。每吸收一个影子使自身攻击力+1，持续1回合。",
    "round": 3,
-   "parameters": [],
+   "parameters": [
+    {
+     "meaning": "技能所需召唤物 ID",
+     "value": 11111
+    }
+   ],
    "buffs": [
     {
      "id": 1110201,

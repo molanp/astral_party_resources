@@ -16,7 +16,16 @@
    "name": "怪力投掷",
    "description": "将2格内的所有敌对角色扔向5格内的一个地块，随后对该地块的所有敌对角色造成2点伤害。",
    "round": 2,
-   "parameters": [],
+   "parameters": [
+    {
+     "meaning": "可投掷目标检测范围（格）",
+     "value": 2
+    },
+    {
+     "meaning": "投掷落点选择范围（格）",
+     "value": 5
+    }
+   ],
    "buffs": []
   },
   {
@@ -45,7 +54,16 @@
    "name": "怪力投掷",
    "description": "将3格内的所有怪物扔向7格内的一个地块，随后对该地块的所有怪物造成2点伤害。",
    "round": 2,
-   "parameters": [],
+   "parameters": [
+    {
+     "meaning": "可投掷目标检测范围（格）",
+     "value": 3
+    },
+    {
+     "meaning": "投掷落点选择范围（格）",
+     "value": 7
+    }
+   ],
    "buffs": []
   },
   {
